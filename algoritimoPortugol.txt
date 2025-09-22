@@ -1,0 +1,41 @@
+programa {
+  funcao inicio() {
+    logico soneca
+    inteiro repeticoesSoneca
+
+    escreva("Despertador toca\n")
+    escreva("Abro os olhos\n")
+    escreva("Pego o celular/despertador\n")
+
+    escreva("Ativar soneca? (1 para sim, 0 para nao): ")
+    leia(soneca)
+
+    se (soneca) {
+      escreva("Ativo a soneca (mais 5 minutos)\n")
+      repeticoesSoneca <- 0
+
+      enquanto (repeticoesSoneca < 2) {
+        escreva("Espero a soneca tocar novamente\n")
+        escreva("Despertador toca de novo\n")
+        repeticoesSoneca <- repeticoesSoneca + 1
+
+        escreva("Ativar soneca novamente? (1 para sim, 0 para nao): ")
+        leia(soneca)
+
+        se (nao soneca) {
+          pare
+        }
+      }
+    }
+
+    escreva("Levanto da cama\n")
+    escreva("Desligo o despertador\n")
+    escreva("Abro a janela\n")
+    escreva("Vou ao banheiro\n")
+    escreva("Lavo o rosto\n")
+    escreva("Escovo os dentes\n")
+    escreva("Bebo um copo d'agua\n")
+    escreva("Preparo o café\n")
+    escreva("Começo o dia\n")
+  }
+}
